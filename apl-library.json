@@ -1,0 +1,20 @@
+{
+  "name": "python_introspection",
+  "package": "python-introspection",
+  "version": "1.0.0",
+  "title": "مكتبة python_introspection — مكتبة python_introspection للغة APL للغة APL",
+  "description": "مكتبة python_introspection للغة APL. كلمات عربية للغة APL تلف حزمة python_introspection.",
+  "entry": "python_introspection_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-introspection"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_introspection"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_introspection"
+}
